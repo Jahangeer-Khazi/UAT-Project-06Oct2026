@@ -3584,6 +3584,7 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>SWIFT</controllingFieldValue>
+            <controllingFieldValue>Failed Authentication</controllingFieldValue>
             <valueName>Fraudulent/Unauthorized</valueName>
         </valueSettings>
         <valueSettings>

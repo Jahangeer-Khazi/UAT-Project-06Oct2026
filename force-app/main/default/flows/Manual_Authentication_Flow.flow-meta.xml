@@ -4909,6 +4909,14 @@
         </value>
     </choices>
     <choices>
+        <name>FraudulentUnauthorized</name>
+        <choiceText>Fraudulent/Unauthorized</choiceText>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>Fraudulent/Unauthorized</stringValue>
+        </value>
+    </choices>
+    <choices>
         <name>ila</name>
         <choiceText>ila</choiceText>
         <dataType>String</dataType>
@@ -8522,6 +8530,12 @@
             </value>
         </inputAssignments>
         <inputAssignments>
+            <field>Sub_Type__c</field>
+            <value>
+                <elementReference>Copy_1_of_Sub_Type_Fraud</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
             <field>Subject</field>
             <value>
                 <elementReference>Copy_1_of_Subjectt</elementReference>
@@ -8782,6 +8796,12 @@
             <field>RecordTypeId</field>
             <value>
                 <elementReference>Copy_2_of_Record_Type.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Sub_Type__c</field>
+            <value>
+                <elementReference>Sub_Type_Fraud_FA</elementReference>
             </value>
         </inputAssignments>
         <inputAssignments>
@@ -9767,6 +9787,24 @@
             <dataType>String</dataType>
             <defaultSelectedChoiceReference>FailAuthentication</defaultSelectedChoiceReference>
             <fieldText>Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>8</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Copy_1_of_Sub_Type_Fraud</name>
+            <choiceReferences>FraudulentUnauthorized</choiceReferences>
+            <dataType>String</dataType>
+            <defaultSelectedChoiceReference>FraudulentUnauthorized</defaultSelectedChoiceReference>
+            <fieldText>Sub Type</fieldText>
             <fieldType>DropdownBox</fieldType>
             <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
             <isRequired>true</isRequired>
@@ -10969,6 +11007,24 @@
             <dataType>String</dataType>
             <defaultSelectedChoiceReference>FailAuthentication</defaultSelectedChoiceReference>
             <fieldText>Type</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>8</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Sub_Type_Fraud_FA</name>
+            <choiceReferences>FraudulentUnauthorized</choiceReferences>
+            <dataType>String</dataType>
+            <defaultSelectedChoiceReference>FraudulentUnauthorized</defaultSelectedChoiceReference>
+            <fieldText>Sub Type</fieldText>
             <fieldType>DropdownBox</fieldType>
             <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
             <isRequired>true</isRequired>
